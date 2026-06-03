@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tennis Club</title>
+</head>
+<body>
+    <p><a href="/">Home</a></p>
+    <header>
+        <h1>Welcome to My Tennis Club </h1>
+    </header>
+    <main>
+        <H1>Members</H1>
+        <ul>
+            {%for x in member%}
+              <li>
+                <p><a href="details/{{x.id}}">{{x.firstname}}  {{x.lastname}}  +254 {{x.phone}}</a> </p>
+              
+               </li>
+            {%endfor%}
+        </ul>
+
+        
+    </main>
+    <footer>
+        <p>&copy; 2026 My Tennis Club</p>
+    </footer>
+</body>
+</html>
